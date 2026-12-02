@@ -1,0 +1,7 @@
+{
+  "minimum_paper_sample": 20,
+  "minimum_profit_factor": 1.1,
+  "minimum_improvement_margin": 0.001,
+  "promotion_cooldown_hours": 24,
+  "maximum_optimizer_persisted_candidates": 1
+}

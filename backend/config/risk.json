@@ -1,0 +1,11 @@
+{
+  "max_position_weight": 0.05,
+  "max_invested_weight": 0.30,
+  "max_positions": 5,
+  "max_daily_orders": 10,
+  "max_daily_loss_pct": 0.01,
+  "max_order_amount": 5000000,
+  "max_quote_age_seconds": 60,
+  "max_abnormal_move_pct": 0.20,
+  "fail_closed": true
+}

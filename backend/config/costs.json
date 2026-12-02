@@ -1,0 +1,8 @@
+{
+  "fee_rate_each_side": 0.00015,
+  "kr_sell_tax_rate": 0.0018,
+  "us_sell_tax_rate": 0.0,
+  "slippage_rate_each_side": 0.001,
+  "fx_conversion": "NOT_IMPLEMENTED",
+  "market_specific_costs": true
+}

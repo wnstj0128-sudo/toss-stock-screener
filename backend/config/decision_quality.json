@@ -1,0 +1,6 @@
+{
+  "false_negative_return_30m": 0.03,
+  "false_positive_return_30m": -0.02,
+  "completion_minutes": 60,
+  "minimum_pattern_sample": 20
+}

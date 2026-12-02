@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="FutureCo Stock V3 자율 퀀트 연구 및 PAPER 트레이딩 랩">
+  <title>FutureCo Stock V3</title><link rel="stylesheet" href="/lab/styles.css?v=20260819-v3">
+</head>
+<body>
+<aside>
+  <a class="brand" href="#dashboard"><b>F</b><span>FutureCo Stock<small>AUTONOMOUS PAPER LAB · V3</small></span></a>
+  <nav id="nav">
+    <button class="active" data-view="dashboard">대시보드</button>
+    <button data-view="analysis">종목 분석</button>
+    <button data-view="scanner">조건검색</button>
+    <button data-view="research">전략 연구</button>
+    <button data-view="backtest">백테스트</button>
+    <button data-view="paper">자동매매 <em>PAPER</em></button>
+    <button data-view="live">라이브 에이전트</button>
+    <button data-view="ledger">거래 원장</button>
+    <button data-view="system">시스템</button>
+    <button data-view="settings">설정</button>
+  </nav>
+  <div class="safe"><i></i><span>LIVE 주문 영구 차단<small>모든 체결은 PAPER입니다</small></span></div>
+</aside>
+<main>
+  <header><div><p>FUTURECO AUTONOMOUS QUANT LAB</p><h1 id="title">운영 대시보드</h1></div><div><span id="profile" class="pill">연결 중</span><button id="refresh">새로고침</button></div></header>
+  <div class="notice"><b>PAPER ONLY</b><span>실제 증권사 주문 경로는 모든 프로필에서 비활성화됩니다.</span><code>LIVE_TRADING_ENABLED = FALSE</code></div>
+  <div id="message"></div>
+
+  <section id="view-dashboard" class="view active">
+    <div class="hero"><div><span class="kicker">RESEARCH → VALIDATE → PAPER</span><h2>거래보다 먼저,<br><mark>검증 가능한 근거</mark></h2><p>동일한 전략 정의가 조건검색, 백테스트, 모의거래에서 작동합니다. 결과는 삭제하지 않고 다음 배치 학습의 근거로 축적합니다.</p></div><div id="agent-summary" class="terminal compact"></div></div>
+    <div id="dashboard-metrics" class="metrics"></div>
+    <article><div class="article-head"><h3>실시간 자동 운영 콘솔</h3><span id="e2e-state" class="pill warn">첫 E2E 확인 중</span></div><div id="operations-console" class="metrics"></div><div id="data-health"></div></article>
+    <div class="grid2"><article><h3>Champion / Exploration</h3><div id="account-summary"></div></article><article><h3>열린 PAPER 포지션</h3><div id="dash-positions"></div></article></div>
+    <article><h3>자동 운영 타임테이블</h3><p id="paper-start-policy"></p><div id="dashboard-timetable"></div></article>
+  </section>
+
+  <section id="view-analysis" class="view"><div class="intro"><div><p>POINT-IN-TIME · CANDIDATE DECISION</p><h2>종목 분석</h2></div><p>모든 후보는 BUY 또는 NO_TRADE와 사유를 남기며, 이후 5·10·30·60분 움직임으로 판단 품질을 검증합니다.</p></div><article><h3>최근 후보 판단과 미래 결과</h3><div id="decision-list"></div></article></section>
+
+  <section id="view-scanner" class="view"><div class="intro"><div><p>SCANNER → STRATEGY</p><h2>자동 조건검색</h2></div><span class="pill">항상 활성화</span></div><div class="grid2"><article><h3>자동 탐색 정책</h3><p>시스템이 한국·미국 시장을 계속 탐색하고 조건 후보를 전략 연구와 검증 단계로 자동 전달합니다. 사이트에서 수동 실행이나 전략 저장은 하지 않습니다.</p></article><article><h3>Strategy Registry</h3><div id="strategy-list"></div></article></div></section>
+
+  <section id="view-research" class="view"><div class="intro"><div><p>BATCH LEARNING</p><h2>전략 연구</h2></div><span class="pill">자동 배치</span></div><div class="pipeline"><span>Outcome/NO_TRADE</span><i>→</i><span>Dataset</span><i>→</i><span>Training</span><i>→</i><span>Walk-Forward</span><i>→</i><span>Challenger</span><i>→</i><span>Champion Gate</span></div><article><h3>자동 연구 파이프라인 상태</h3><div id="research-pipeline" class="metrics"></div></article><div class="grid2"><article><h3>전략과 역할</h3><div id="research-strategies"></div></article><article><h3>학습 모델</h3><div id="model-list"></div></article></div><div class="grid2"><article><h3>판단 품질 · 오탐/미탐</h3><div id="decision-quality"></div></article><article><h3>최근 연구 기록</h3><div id="research-list"></div></article></div><article><h3>최근 시스템이 배운 것</h3><div id="learned-patterns"></div></article></section>
+
+  <section id="view-backtest" class="view"><div class="intro"><div><p>NO LOOK-AHEAD</p><h2>자동 백테스트 조건 실험</h2></div><span class="pill">자동 실행</span></div><div class="rules"><span>Signal <b>D일 종가</b></span><span>Entry <b>D+1 시가</b></span><span>비용 <b>수수료·세금·슬리피지</b></span><span>동일 봉 <b>손절 우선</b></span></div><article><h3>최신 자동 검증 결과</h3><div id="backtest-list"></div></article></section>
+
+  <section id="view-paper" class="view"><div class="intro"><div><p>REAL DATA · VIRTUAL FILL</p><h2>자동매매 <small>PAPER ONLY</small></h2></div><span class="pill">항상 활성화</span></div><div id="paper-metrics" class="metrics"></div><div class="grid2"><article><h3>Champion 포지션</h3><div id="champion-positions"></div></article><article><h3>Exploration 포지션</h3><div id="exploration-positions"></div></article></div><article><h3>최근 PAPER 주문</h3><div id="paper-orders"></div></article></section>
+
+  <section id="view-live" class="view"><div class="intro"><div><p>SSE · DURABLE EVENT BUS</p><h2>라이브 PAPER 에이전트</h2></div><span id="stream-state" class="pill warn">연결 확인 중</span></div><div id="session-grid" class="metrics"></div><article><h3>시장별 자동 순환</h3><div id="live-timetable"></div></article><div class="grid2"><article><h3>후보 순위·선정 근거·현재 상태</h3><div id="candidate-list"></div></article><article><h3>실시간 PAPER 포지션</h3><div id="live-positions"></div></article></div><article><h3>오늘의 BUY / NO_TRADE 판단</h3><div id="live-decision-summary"></div></article><article><h3>저장된 라이브 PAPER 거래내역</h3><p>거래가 없어도 이 영역은 항상 표시됩니다. 기록은 재접속 후 데이터베이스에서 복원됩니다.</p><div id="live-orders"></div></article><article><div class="article-head"><h3>Agent Terminal</h3><button id="clear-terminal" class="ghost">화면 지우기</button></div><div id="event-terminal" class="terminal" aria-live="polite"></div></article></section>
+
+  <section id="view-ledger" class="view"><div class="intro"><div><p>LATEST FIRST</p><h2>거래 원장</h2></div><select id="ledger-source"><option value="ALL">전체 출처</option><option value="CHAMPION">Champion</option><option value="EXPLORATION">Exploration</option></select></div><article><div id="ledger-list"></div><div class="pager"><button id="ledger-prev">이전</button><span id="ledger-page"></span><button id="ledger-next">다음</button></div></article><article id="ledger-detail" class="detail hidden"></article></section>
+
+  <section id="view-system" class="view"><div class="intro"><div><p>TRUTHFUL OPERATIONS</p><h2>시스템 상태</h2></div></div><article><h3>프로필 Capability</h3><div id="capabilities" class="chips"></div></article><article><h3>데이터 공급자·지연·런타임</h3><div id="system-data-health"></div></article><article><h3>Worker heartbeat</h3><div id="worker-list"></div></article><article><h3>감사 로그</h3><div id="audit-list"></div></article></section>
+  <section id="view-settings" class="view"><div class="intro"><div><p>SAFE DEFAULTS</p><h2>설정</h2></div></div><div class="grid2"><article><h3>고정 History Baseline</h3><pre id="baseline"></pre></article><article><h3>데이터 정책</h3><p>프리마켓·분봉은 공급자 지원 데이터가 있을 때만 사용합니다. 미지원 상태에서는 신호를 만들지 않고 DATA_UNAVAILABLE을 표시합니다.</p></article></div></section>
+</main>
+<script src="/lab/app.js?v=20260819-v3" defer></script>
+</body></html>

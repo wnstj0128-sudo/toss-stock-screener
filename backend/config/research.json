@@ -1,0 +1,12 @@
+{
+  "target_horizon_days": 5,
+  "allowed_target_horizons": [1, 3, 5, 10],
+  "default_backtest_preset": "1M",
+  "validation_sequence": ["1M", "3M", "6M", "1Y", "WALK_FORWARD", "COST_STRESS"],
+  "score_weights": {"1M": 0.30, "3M": 0.25, "6M": 0.20, "WALK": 0.15, "PAPER": 0.10},
+  "min_trades": 10,
+  "max_mdd": 0.25,
+  "min_profit_factor": 1.05,
+  "cost_stress_slippage": [0.001, 0.002, 0.003],
+  "per_trade_retraining": false
+}

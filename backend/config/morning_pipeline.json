@@ -1,0 +1,30 @@
+{
+  "overnight_top_n": 20,
+  "premarket_top_n": 10,
+  "minimum_liquidity_score": 0.35,
+  "minimum_signal_score": 0.62,
+  "exploration_initial_cash": 10000000,
+  "exploration_position_weight": 0.01,
+  "opening_range_minutes": 10,
+  "market_cycles": {
+    "KR": {
+      "timezone": "Asia/Seoul",
+      "paper_start": "09:00",
+      "paper_end": "15:30",
+      "review": "15:40",
+      "candidate_scan": "16:00",
+      "premarket": "08:10",
+      "opening_check": "09:12"
+    },
+    "US": {
+      "timezone": "America/New_York",
+      "paper_start": "09:30",
+      "paper_end": "16:00",
+      "review": "16:10",
+      "candidate_scan": "16:30",
+      "premarket": "09:00",
+      "opening_check": "09:42"
+    }
+  },
+  "provider_capabilities": {"mock": {"premarket": false, "intraday": false}, "toss": {"premarket": false, "intraday": false}}
+}

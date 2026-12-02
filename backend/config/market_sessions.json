@@ -1,0 +1,17 @@
+{
+  "KR": {
+    "timezone": "Asia/Seoul",
+    "premarket_start": "08:00", "opening_start": "09:00", "opening_end": "09:10",
+    "regular_start": "09:10", "regular_end": "15:30", "after_market_end": "18:00"
+  },
+  "NXT": {
+    "timezone": "Asia/Seoul",
+    "premarket_start": "08:00", "opening_start": "08:00", "opening_end": "08:10",
+    "regular_start": "08:10", "regular_end": "20:00", "after_market_end": "20:00"
+  },
+  "US": {
+    "timezone": "America/New_York",
+    "premarket_start": "04:00", "opening_start": "09:30", "opening_end": "09:40",
+    "regular_start": "09:40", "regular_end": "16:00", "after_market_end": "20:00"
+  }
+}

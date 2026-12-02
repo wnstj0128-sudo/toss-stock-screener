@@ -1,0 +1,24 @@
+{
+  "HYBRID_CLOUD": {
+    "description": "24/7 operational runtime; heavy research is disabled",
+    "paper_worker_seconds": 60,
+    "scanner_seconds": 60,
+    "position_monitor_seconds": 3,
+    "candidate_outcome_seconds": 10,
+    "research": false
+  },
+  "HYBRID_RESEARCH": {
+    "description": "Incremental cloud sync and batch research on a separate PC",
+    "cloud_sync_minutes": 15,
+    "research_hour_local": 18,
+    "paper_execution": false
+  },
+  "STANDALONE_LOCAL": {
+    "description": "All operational and research capabilities on one PC",
+    "paper_worker_seconds": 60,
+    "scanner_seconds": 60,
+    "position_monitor_seconds": 3,
+    "candidate_outcome_seconds": 10,
+    "research_hour_local": 18
+  }
+}

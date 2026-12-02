@@ -1,0 +1,1 @@
+"""Formula-based market analysis."""
